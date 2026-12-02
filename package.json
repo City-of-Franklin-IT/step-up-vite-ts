@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "image": "hcr.io/city-of-franklin-it/step-up-vite-ts:1.0.1",
+  "image": "hcr.io/city-of-franklin-it/step-up-vite-ts:1.0.2",
   "scripts": {
     "test": "node --experimental-vm-modules node_modules/.bin/vitest",
     "dev": "vite --port 6000",
