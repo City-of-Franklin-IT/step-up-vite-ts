@@ -144,3 +144,7 @@ Follow the coding standards defined in `/opt/claude-standards/`:
 - **IMPORT_ORGANIZATION.md** - Import ordering and comment conventions
 - **VERSION_CONTROL.md** - Git workflow, npm audit, sensitive data handling
 - **README_TEMPLATE.md** - README structure and style guidelines
+
+## Rebrand
+
+Primary color is `#00467f` (the City seal blue). The Footer shows the white City IT logo (`src/assets/icons/cof/cof-it-horizontal-white.png`) with the current year; favicons in `public/favicons/` are generated from `cof-seal.png`. The Header keeps the Fire Department logo (`ffd.png`) on purpose. `font-myriad` (Footer copyright only) falls back to Source Sans 3 until the licensed Myriad files are added to `src/assets/fonts/`.
